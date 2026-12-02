@@ -3,12 +3,22 @@
   <channel>
     <title>Swaya Changelog &amp; Releases</title>
     <link>https://swaya.xyz/changelog/</link>
-    <description>Full release history and update notes for Swaya on Windows 10/11 (v1.1.0 to v1.1.26): media organizer, link importer, and player updates.</description>
+    <description>Full release history and update notes for Swaya on Windows 10/11 (v1.1.0 to v1.2.0): media organizer, link importer, and player updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 26 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://swaya.xyz/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Swaya v1.1.26 (Latest)</title>
+      <title>Swaya v1.2.0 (Latest)</title>
+      <link>https://swaya.xyz/changelog/#v1.2.0</link>
+      <guid isPermaLink="false">swaya-release-1.2.0</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• Introduced the native Android &amp; Android TV companion app with automatic LAN discovery, QR/PIN TV claim pairing, native hardware playback, and desktop Cast remote controls
+• Added LAN remote web access with QR session auth and Firewall management, plus live FFmpeg HLS multi-audio transcoding, external/embedded subtitles, and an isolated Torrent worker
+• Upgraded Organizer matching for structured VR and underscore filenames with automatic NO_MATCH rescan retry, sample/trailer clip filtering, and incremental catalog fingerprint catch-up sync
+• Sped up Windows installer startup sync with upfront permissions and localized status messages, improved the What&apos;s New update modal, and delivered broad performance &amp; UI stability fixes</description>
+    </item>
+    <item>
+      <title>Swaya v1.1.26 (Organizer &amp; Logs)</title>
       <link>https://swaya.xyz/changelog/#v1.1.26</link>
       <guid isPermaLink="false">swaya-release-1.1.26</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
