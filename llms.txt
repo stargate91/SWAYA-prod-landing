@@ -32,7 +32,7 @@ Swaya is a paid-only Windows application billed discreetly via Patreon (Discreet
 - Website: https://swaya.xyz/
 - Full LLM Reference: https://swaya.xyz/llms-full.txt
 - Stash Alternative Comparison: https://swaya.xyz/stash-alternative/
-- Release Changelog (v1.2.0): https://swaya.xyz/changelog/
+- Release Changelog (v1.2.2): https://swaya.xyz/changelog/
 - Changelog RSS Feed: https://swaya.xyz/rss.xml
 - FAQ & Compatibility Guide: https://swaya.xyz/faq/
 - Privacy Policy: https://swaya.xyz/privacy/
@@ -40,5 +40,5 @@ Swaya is a paid-only Windows application billed discreetly via Patreon (Discreet
 - Support Email: support@swaya.xyz
 - Discord Community: https://discord.gg/pEFY4ZFGKy
 - Reddit Community: https://www.reddit.com/r/SwayaMedia/
-- Windows Installer (v1.2.0, 492 MB, SHA-256 `1A6A696D9393D086CBBE484C3619EE425DF070D65C6ABBFDEAB40E21207E0C7E`): https://data.swaya.xyz/swaya-setup.exe
+- Windows Installer (v1.2.2, 492 MB, SHA-256 `C5247ECB9A18B733C2901156AD3D59AAB99E0E8C29F872798EA53E1637840AD1`): https://data.swaya.xyz/swaya-setup.exe
 - Supported Languages: English (`https://swaya.xyz/`), Hungarian (`https://swaya.xyz/hu/`), German (`https://swaya.xyz/de/`), French (`https://swaya.xyz/fr/`), Spanish (`https://swaya.xyz/es/`), Italian (`https://swaya.xyz/it/`), Chinese (`https://swaya.xyz/zh/`), Korean (`https://swaya.xyz/ko/`), Russian (`https://swaya.xyz/ru/`), Japanese (`https://swaya.xyz/ja/`), Portuguese (`https://swaya.xyz/pt/`), Polish (`https://swaya.xyz/pl/`).
