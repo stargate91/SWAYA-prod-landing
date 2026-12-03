@@ -3,9 +3,9 @@
 > Ditch messy folders. Swaya turns your porn videos and photo galleries into a fast, private Windows 10/11 library with built-in player and instant F10 hide. Organize local videos, photo galleries, and favorite stars in a fast Windows 10/11 desktop app with built-in HD/4K player, 1-click undo sorting, and instant F10 panic hide.
 
 - Official Website: https://swaya.xyz/
-- Latest Release: v1.2.4 (2026-12-03, Windows 64-bit installer, 492 MB)
+- Latest Release: v1.2.5 (2026-12-03, Windows 64-bit installer, 492 MB)
 - Direct Installer URL: https://data.swaya.xyz/swaya-setup.exe
-- Installer SHA-256: `10A3BD8228A93111B7AB7302E53926079038520DBA1D852F190CCE4DF33DF67E`
+- Installer SHA-256: `D2776AF06BEB531B1DD8BE612CEDE0A977484FF4867CF115BD393A09B577185B`
 - Support Contact: support@swaya.xyz
 - Community (Discord): https://discord.gg/pEFY4ZFGKy
 - Community (Reddit): https://www.reddit.com/r/SwayaMedia/
@@ -125,9 +125,9 @@ Full Terms: https://swaya.xyz/terms/
 - **Recommended**: Windows 10 / 11 (64-bit), Modern quad-core CPU, 8 GB+ RAM, 25+ GB free space (SSD recommended), Dedicated GPU with hardware video decoding.
 
 ## Installer Security & Privacy Verification
-- **Installer File**: `swaya-setup.exe` (NSIS Windows 64-bit installer, v1.2.4, 492 MB / 515513657 bytes)
+- **Installer File**: `swaya-setup.exe` (NSIS Windows 64-bit installer, v1.2.5, 492 MB / 515514961 bytes)
 - **Download URL**: https://data.swaya.xyz/swaya-setup.exe
-- **SHA-256 Checksum**: `10A3BD8228A93111B7AB7302E53926079038520DBA1D852F190CCE4DF33DF67E`
+- **SHA-256 Checksum**: `D2776AF06BEB531B1DD8BE612CEDE0A977484FF4867CF115BD393A09B577185B`
 - **Local-First Architecture**: Local video files, photo galleries, favorite lists, finish history, and personal stats stay directly on the user's Windows drive and are never uploaded or sold.
 - **When Outbound Requests Occur**: Only for license key/Patreon activation, app updates, streaming scene trailers, fetching online catalog cover images, or using the optional invite-only Friends feature.
 - **Website Tracking**: `swaya.xyz` is a static website with zero analytics trackers and zero advertising cookies; only `localStorage` (`swaya_web_locale`) is used if a user selects a language.
