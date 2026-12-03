@@ -3,12 +3,20 @@
   <channel>
     <title>Swaya Changelog &amp; Releases</title>
     <link>https://swaya.xyz/changelog/</link>
-    <description>Full release history and update notes for Swaya on Windows 10/11 (v1.1.0 to v1.2.2): media organizer, link importer, and player updates.</description>
+    <description>Full release history and update notes for Swaya on Windows 10/11 (v1.1.0 to v1.2.3): media organizer, link importer, and player updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://swaya.xyz/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Swaya v1.2.2 (Latest)</title>
+      <title>Swaya v1.2.3 (Latest)</title>
+      <link>https://swaya.xyz/changelog/#v1.2.3</link>
+      <guid isPermaLink="false">swaya-release-1.2.3</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• Hardened backend catalog pagination cursor decoding to explicitly reject malformed cursor payloads alongside strict mypy type-checking fixes across 44 backend modules
+• Removed unused frontend UI primitives, hooks, and dead exports across the Electron/React codebase for a cleaner and leaner application bundle</description>
+    </item>
+    <item>
+      <title>Swaya v1.2.2 (Startup &amp; Android Hotfix)</title>
       <link>https://swaya.xyz/changelog/#v1.2.2</link>
       <guid isPermaLink="false">swaya-release-1.2.2</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
