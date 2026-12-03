@@ -3,12 +3,21 @@
   <channel>
     <title>Swaya Changelog &amp; Releases</title>
     <link>https://swaya.xyz/changelog/</link>
-    <description>Full release history and update notes for Swaya on Windows 10/11 (v1.1.0 to v1.2.3): media organizer, link importer, and player updates.</description>
+    <description>Full release history and update notes for Swaya on Windows 10/11 (v1.1.0 to v1.2.4): media organizer, link importer, and player updates.</description>
     <language>en-us</language>
     <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://swaya.xyz/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Swaya v1.2.3 (Latest)</title>
+      <title>Swaya v1.2.4 (Latest)</title>
+      <link>https://swaya.xyz/changelog/#v1.2.4</link>
+      <guid isPermaLink="false">swaya-release-1.2.4</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• Overhauled TV Mode ergonomics and D-pad navigation with 10-foot typography and grid scaling, unclipped card focus rings across scroll rows and detail grids, single-row inline filter toolbars, and removal of desktop-only clutter
+• Added live sub-step progress reporting for catalog fingerprint sync alongside faster delta and popularity ranking updates and redundant database index cleanup
+• Added real-time SSE synchronization for ratings, favorites, follows, and bookmarks, plus refined player controls, lightbox zoom, and accurate cast device identification</description>
+    </item>
+    <item>
+      <title>Swaya v1.2.3 (Stability &amp; Code Cleanup)</title>
       <link>https://swaya.xyz/changelog/#v1.2.3</link>
       <guid isPermaLink="false">swaya-release-1.2.3</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
