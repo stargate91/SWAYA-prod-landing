@@ -3,12 +3,21 @@
   <channel>
     <title>Swaya Changelog &amp; Releases</title>
     <link>https://swaya.xyz/changelog/</link>
-    <description>Full release history and update notes for Swaya on Windows 10/11 (v1.1.0 to v1.2.5): media organizer, link importer, and player updates.</description>
+    <description>Full release history and update notes for Swaya on Windows 10/11 &amp; Linux (v1.1.0 to v1.2.6): media organizer, link importer, and player updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://swaya.xyz/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Swaya v1.2.5 (Latest)</title>
+      <title>Swaya v1.2.6 (Latest)</title>
+      <link>https://swaya.xyz/changelog/#v1.2.6</link>
+      <guid isPermaLink="false">swaya-release-1.2.6</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• Added full 64-bit Linux desktop support (.AppImage and .deb) with XDG user directories, Wayland/X11 integration, first-run onboarding catalog setup across 12 languages, and native AppImage self-updates
+• Improved Friends sharing so performers show your active catalog profile picture to friends (including cached and clustered profiles, with safe fallback for custom uploads) and sync automatically after profile photo changes
+• Hardened diagnostic error logging across backend and Electron/renderer, guarded Windows log writes against file locks, and added timeout and recovery handling to health polling, trailers, and WebTorrent streaming</description>
+    </item>
+    <item>
+      <title>Swaya v1.2.5 (Android Patch Fix)</title>
       <link>https://swaya.xyz/changelog/#v1.2.5</link>
       <guid isPermaLink="false">swaya-release-1.2.5</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
