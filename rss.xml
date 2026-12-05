@@ -3,12 +3,20 @@
   <channel>
     <title>Swaya Changelog &amp; Releases</title>
     <link>https://swaya.xyz/changelog/</link>
-    <description>Full release history and update notes for Swaya on Windows 10/11 &amp; Linux (v1.1.0 to v1.2.7): media organizer, link importer, and player updates.</description>
+    <description>Full release history and update notes for Swaya on Windows 10/11 &amp; Linux (v1.1.0 to v1.2.8): media organizer, link importer, and player updates.</description>
     <language>en-us</language>
     <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://swaya.xyz/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Swaya v1.2.7 (Latest)</title>
+      <title>Swaya v1.2.8 (Latest)</title>
+      <link>https://swaya.xyz/changelog/#v1.2.8</link>
+      <guid isPermaLink="false">swaya-release-1.2.8</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• Fixed cumulative in-app Windows patches missing newly added Electron main-process and torrent worker runtime dependencies (such as electron-log and write-file-atomic) when updating from older installers
+• Updated the patch packager to automatically scan Electron and worker scripts and bundle their transitive runtime node_modules dependencies into every patch archive</description>
+    </item>
+    <item>
+      <title>Swaya v1.2.7 (Favorites, Startup &amp; Speed)</title>
       <link>https://swaya.xyz/changelog/#v1.2.7</link>
       <guid isPermaLink="false">swaya-release-1.2.7</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
