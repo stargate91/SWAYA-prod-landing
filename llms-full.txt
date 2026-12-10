@@ -3,13 +3,13 @@
 > Ditch messy folders. Swaya turns your porn videos and photo galleries into a fast, private Windows & Linux library with built-in player and instant F10 hide. Organize local videos, photo galleries, and favorite stars in a fast Windows & Linux desktop app with built-in HD/4K player, 1-click undo sorting, and instant F10 panic hide.
 
 - Official Website: https://swaya.xyz/
-- Latest Release: v1.2.8 (2026-12-05, Windows 64-bit 460 MB / Linux AppImage 516 MB / Linux .deb 426 MB)
+- Latest Release: v1.2.9 (2026-12-10, Windows 64-bit 460 MB / Linux AppImage 516 MB / Linux .deb 426 MB)
 - Windows Installer URL: https://data.swaya.xyz/swaya-setup.exe
-- Windows Installer SHA-256: `BFED4045A912538B53E183A8A9B55F69105BADF7C50C0DBA2B1A458ABC4AB8AA`
+- Windows Installer SHA-256: `02D6861FB73E409DEDAD154B8F8EAEDF95D99594C2D6ABFA71BFBB0ADE306A38`
 - Linux AppImage URL (x64): https://data.swaya.xyz/swaya-linux-x86_64.AppImage
-- Linux AppImage SHA-256: `255AEF55DF0ADDD23726B075BA602A444DD0EF65713041442BC2CC69ED299E04`
+- Linux AppImage SHA-256: `26C11F23B3AA85EF4539BFEE44D6AA30CC4DCCE5D100E971B4355BB185822EE4`
 - Linux .deb URL (amd64): https://data.swaya.xyz/swaya-linux-amd64.deb
-- Linux .deb SHA-256: `17F77BA02A38C6BBF74D6703B616EB2ABDE2FC1F7F21AC2F5DB072471F309584`
+- Linux .deb SHA-256: `FAC6DF731F047CA7DC7F46ABBD673D5DB22154AC59D33AC878D6B59D137FFA5B`
 - Support Contact: support@swaya.xyz
 - Community (Discord): https://discord.gg/pEFY4ZFGKy
 - Community (Reddit): https://www.reddit.com/r/SwayaMedia/
@@ -96,7 +96,7 @@ Browser video players often struggle with MKV containers, high-bitrate 4K HEVC, 
 ## Pricing, Licensing & Refund Policy
 Swaya is a paid desktop application for Windows and Linux billed via Patreon (Discreet Patreon charge on your bank statement (never the app name); Cancel anytime on Patreon in 1 click, no lock-in; Active Windows & Linux updates & direct Discord support).
 
-- **Member (€8 / month, Recommended)**:
+- **Member (€8 / month, Full Access)**:
   - Full unrestricted access to the Swaya desktop app (Windows & Linux)
   - All future updates & improvements included
   - Discord Member access & community support
@@ -129,9 +129,9 @@ Full Terms: https://swaya.xyz/terms/
 - **Recommended**: Windows 10 / 11 · Linux (64-bit), Modern quad-core CPU, 8 GB+ RAM, 25+ GB free space (SSD recommended), Dedicated GPU with hardware video decoding.
 
 ## Installer Security & Privacy Verification
-- **Windows Installer**: `swaya-setup.exe` (NSIS Windows 64-bit installer, v1.2.8, 460 MB / 482278873 bytes) — https://data.swaya.xyz/swaya-setup.exe — SHA-256: `BFED4045A912538B53E183A8A9B55F69105BADF7C50C0DBA2B1A458ABC4AB8AA`
-- **Linux AppImage**: `swaya-linux-x86_64.AppImage` (x64 portable desktop bundle, v1.2.8, 516 MB / 541174338 bytes) — https://data.swaya.xyz/swaya-linux-x86_64.AppImage — SHA-256: `255AEF55DF0ADDD23726B075BA602A444DD0EF65713041442BC2CC69ED299E04`
-- **Linux .deb Package**: `swaya-linux-amd64.deb` (Debian / Ubuntu amd64 package, v1.2.8, 426 MB / 446874660 bytes) — https://data.swaya.xyz/swaya-linux-amd64.deb — SHA-256: `17F77BA02A38C6BBF74D6703B616EB2ABDE2FC1F7F21AC2F5DB072471F309584`
+- **Windows Installer**: `swaya-setup.exe` (NSIS Windows 64-bit installer, v1.2.9, 460 MB / 482364506 bytes) — https://data.swaya.xyz/swaya-setup.exe — SHA-256: `02D6861FB73E409DEDAD154B8F8EAEDF95D99594C2D6ABFA71BFBB0ADE306A38`
+- **Linux AppImage**: `swaya-linux-x86_64.AppImage` (x64 portable desktop bundle, v1.2.9, 516 MB / 541272675 bytes) — https://data.swaya.xyz/swaya-linux-x86_64.AppImage — SHA-256: `26C11F23B3AA85EF4539BFEE44D6AA30CC4DCCE5D100E971B4355BB185822EE4`
+- **Linux .deb Package**: `swaya-linux-amd64.deb` (Debian / Ubuntu amd64 package, v1.2.9, 426 MB / 446939572 bytes) — https://data.swaya.xyz/swaya-linux-amd64.deb — SHA-256: `FAC6DF731F047CA7DC7F46ABBD673D5DB22154AC59D33AC878D6B59D137FFA5B`
 - **Local-First Architecture**: Local video files, photo galleries, favorite lists, finish history, and personal stats stay directly on the user's PC drive and are never uploaded or sold.
 - **When Outbound Requests Occur**: Only for license key/Patreon activation, app updates, streaming scene trailers, fetching online catalog cover images, or using the optional invite-only Friends feature.
 - **Website Tracking**: `swaya.xyz` is a static website with zero analytics trackers and zero advertising cookies; only `localStorage` (`swaya_web_locale`) is used if a user selects a language.
