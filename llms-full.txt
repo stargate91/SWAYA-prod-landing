@@ -3,13 +3,13 @@
 > Ditch messy folders. Swaya turns your porn videos and photo galleries into a fast, private Windows & Linux library with built-in player and instant F10 hide. Organize local videos, photo galleries, and favorite stars in a fast Windows & Linux desktop app with built-in HD/4K player, 1-click undo sorting, and instant F10 panic hide.
 
 - Official Website: https://swaya.xyz/
-- Latest Release: v1.2.9 (2026-12-10, Windows 64-bit 460 MB / Linux AppImage 516 MB / Linux .deb 426 MB)
+- Latest Release: v1.2.10 (2026-12-12, Windows 64-bit 461 MB / Linux AppImage 517 MB / Linux .deb 427 MB)
 - Windows Installer URL: https://data.swaya.xyz/swaya-setup.exe
-- Windows Installer SHA-256: `02D6861FB73E409DEDAD154B8F8EAEDF95D99594C2D6ABFA71BFBB0ADE306A38`
+- Windows Installer SHA-256: `84E28E5F06EEBBD3E2EDB4FE244A6E97F1B2CEC04A8BB03B8CBC0718D7C8A58E`
 - Linux AppImage URL (x64): https://data.swaya.xyz/swaya-linux-x86_64.AppImage
-- Linux AppImage SHA-256: `26C11F23B3AA85EF4539BFEE44D6AA30CC4DCCE5D100E971B4355BB185822EE4`
+- Linux AppImage SHA-256: `F68B4785F2A4B7EF1217C1F349C8F470D57630EEC277C02A862EFD51968F3D82`
 - Linux .deb URL (amd64): https://data.swaya.xyz/swaya-linux-amd64.deb
-- Linux .deb SHA-256: `FAC6DF731F047CA7DC7F46ABBD673D5DB22154AC59D33AC878D6B59D137FFA5B`
+- Linux .deb SHA-256: `38BCB9FA67CE321C00D1CA5EB32390AD23939106B72EFFE151C2CD6CA08A8D42`
 - Support Contact: support@swaya.xyz
 - Community (Discord): https://discord.gg/pEFY4ZFGKy
 - Community (Reddit): https://www.reddit.com/r/SwayaMedia/
@@ -129,9 +129,9 @@ Full Terms: https://swaya.xyz/terms/
 - **Recommended**: Windows 10 / 11 · Linux (64-bit), Modern quad-core CPU, 8 GB+ RAM, 25+ GB free space (SSD recommended), Dedicated GPU with hardware video decoding.
 
 ## Installer Security & Privacy Verification
-- **Windows Installer**: `swaya-setup.exe` (NSIS Windows 64-bit installer, v1.2.9, 460 MB / 482364506 bytes) — https://data.swaya.xyz/swaya-setup.exe — SHA-256: `02D6861FB73E409DEDAD154B8F8EAEDF95D99594C2D6ABFA71BFBB0ADE306A38`
-- **Linux AppImage**: `swaya-linux-x86_64.AppImage` (x64 portable desktop bundle, v1.2.9, 516 MB / 541272675 bytes) — https://data.swaya.xyz/swaya-linux-x86_64.AppImage — SHA-256: `26C11F23B3AA85EF4539BFEE44D6AA30CC4DCCE5D100E971B4355BB185822EE4`
-- **Linux .deb Package**: `swaya-linux-amd64.deb` (Debian / Ubuntu amd64 package, v1.2.9, 426 MB / 446939572 bytes) — https://data.swaya.xyz/swaya-linux-amd64.deb — SHA-256: `FAC6DF731F047CA7DC7F46ABBD673D5DB22154AC59D33AC878D6B59D137FFA5B`
+- **Windows Installer**: `swaya-setup.exe` (NSIS Windows 64-bit installer, v1.2.10, 461 MB / 482956883 bytes) — https://data.swaya.xyz/swaya-setup.exe — SHA-256: `84E28E5F06EEBBD3E2EDB4FE244A6E97F1B2CEC04A8BB03B8CBC0718D7C8A58E`
+- **Linux AppImage**: `swaya-linux-x86_64.AppImage` (x64 portable desktop bundle, v1.2.10, 517 MB / 542289245 bytes) — https://data.swaya.xyz/swaya-linux-x86_64.AppImage — SHA-256: `F68B4785F2A4B7EF1217C1F349C8F470D57630EEC277C02A862EFD51968F3D82`
+- **Linux .deb Package**: `swaya-linux-amd64.deb` (Debian / Ubuntu amd64 package, v1.2.10, 427 MB / 447533272 bytes) — https://data.swaya.xyz/swaya-linux-amd64.deb — SHA-256: `38BCB9FA67CE321C00D1CA5EB32390AD23939106B72EFFE151C2CD6CA08A8D42`
 - **Local-First Architecture**: Local video files, photo galleries, favorite lists, finish history, and personal stats stay directly on the user's PC drive and are never uploaded or sold.
 - **When Outbound Requests Occur**: Only for license key/Patreon activation, app updates, streaming scene trailers, fetching online catalog cover images, or using the optional invite-only Friends feature.
 - **Website Tracking**: `swaya.xyz` is a static website with zero analytics trackers and zero advertising cookies; only `localStorage` (`swaya_web_locale`) is used if a user selects a language.

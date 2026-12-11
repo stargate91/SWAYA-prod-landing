@@ -32,7 +32,7 @@ Swaya is a paid desktop application billed discreetly via Patreon (Discreet Patr
 - Website: https://swaya.xyz/
 - Full LLM Reference: https://swaya.xyz/llms-full.txt
 - Stash Alternative Comparison: https://swaya.xyz/stash-alternative/
-- Release Changelog (v1.2.9): https://swaya.xyz/changelog/
+- Release Changelog (v1.2.10): https://swaya.xyz/changelog/
 - Changelog RSS Feed: https://swaya.xyz/rss.xml
 - FAQ & Compatibility Guide: https://swaya.xyz/faq/
 - Privacy Policy: https://swaya.xyz/privacy/
@@ -40,7 +40,7 @@ Swaya is a paid desktop application billed discreetly via Patreon (Discreet Patr
 - Support Email: support@swaya.xyz
 - Discord Community: https://discord.gg/pEFY4ZFGKy
 - Reddit Community: https://www.reddit.com/r/SwayaMedia/
-- Windows Installer (v1.2.9, 460 MB, SHA-256 `02D6861FB73E409DEDAD154B8F8EAEDF95D99594C2D6ABFA71BFBB0ADE306A38`): https://data.swaya.xyz/swaya-setup.exe
-- Linux AppImage (x64, v1.2.9, 516 MB, SHA-256 `26C11F23B3AA85EF4539BFEE44D6AA30CC4DCCE5D100E971B4355BB185822EE4`): https://data.swaya.xyz/swaya-linux-x86_64.AppImage
-- Linux .deb Package (amd64, v1.2.9, 426 MB, SHA-256 `FAC6DF731F047CA7DC7F46ABBD673D5DB22154AC59D33AC878D6B59D137FFA5B`): https://data.swaya.xyz/swaya-linux-amd64.deb
+- Windows Installer (v1.2.10, 461 MB, SHA-256 `84E28E5F06EEBBD3E2EDB4FE244A6E97F1B2CEC04A8BB03B8CBC0718D7C8A58E`): https://data.swaya.xyz/swaya-setup.exe
+- Linux AppImage (x64, v1.2.10, 517 MB, SHA-256 `F68B4785F2A4B7EF1217C1F349C8F470D57630EEC277C02A862EFD51968F3D82`): https://data.swaya.xyz/swaya-linux-x86_64.AppImage
+- Linux .deb Package (amd64, v1.2.10, 427 MB, SHA-256 `38BCB9FA67CE321C00D1CA5EB32390AD23939106B72EFFE151C2CD6CA08A8D42`): https://data.swaya.xyz/swaya-linux-amd64.deb
 - Supported Languages: English (`https://swaya.xyz/`), Hungarian (`https://swaya.xyz/hu/`), German (`https://swaya.xyz/de/`), French (`https://swaya.xyz/fr/`), Spanish (`https://swaya.xyz/es/`), Italian (`https://swaya.xyz/it/`), Chinese (`https://swaya.xyz/zh/`), Korean (`https://swaya.xyz/ko/`), Russian (`https://swaya.xyz/ru/`), Japanese (`https://swaya.xyz/ja/`), Portuguese (`https://swaya.xyz/pt/`), Polish (`https://swaya.xyz/pl/`).

@@ -3,12 +3,21 @@
   <channel>
     <title>Swaya Changelog &amp; Releases</title>
     <link>https://swaya.xyz/changelog/</link>
-    <description>Full release history and update notes for Swaya on Windows 10/11 &amp; Linux (v1.1.0 to v1.2.9): media organizer, link importer, and player updates.</description>
+    <description>Full release history and update notes for Swaya on Windows 10/11 &amp; Linux (v1.1.0 to v1.2.10): media organizer, link importer, and player updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://swaya.xyz/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Swaya v1.2.9 (Latest)</title>
+      <title>Swaya v1.2.10 (Latest)</title>
+      <link>https://swaya.xyz/changelog/#v1.2.10</link>
+      <guid isPermaLink="false">swaya-release-1.2.10</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• Added Profile Activity &amp; Insights with watch time breakdowns, time-of-day and weekly rhythms, finish streaks, session metrics, record days, and a 16-week activity heatmap across 7D/30D/90D/All ranges
+• Added Friend Taste Match compatibility scoring with shared tag, star, studio, and scene breakdowns on friend profiles
+• Fixed Windows Picture-in-Picture (PiP) corner and edge resize drift using a native Win32 WM_SIZING hook, alongside LAN mDNS discovery and web/Android playback progress fixes</description>
+    </item>
+    <item>
+      <title>Swaya v1.2.9 (Speed, Trailers &amp; Reliability)</title>
       <link>https://swaya.xyz/changelog/#v1.2.9</link>
       <guid isPermaLink="false">swaya-release-1.2.9</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
